@@ -107,3 +107,12 @@ Each non-gameplay scene has a simple `OnGUI`-based controller:
 - **Input dual-path:** Always check `inputManager != null` before using the new Input System; provide an `else` fallback using legacy `Input.*`.
 - **Meteor prefab arrays** are assigned in the Inspector on `MeteorSpawner`. `MeteorSplit.Awake()` copies them from the spawner if its own arrays are empty — this means newly runtime-spawned split meteors still have the correct prefab references.
 - **Tag-based collision:** Collision logic compares `gameObject.tag` strings. When adding new destructible types, register them in `ProjectSettings/TagManager.asset` and add cases to `GameConstants.GetScoreByTag()` and the relevant `OnTriggerEnter2D`/`OnCollisionEnter2D` handlers.
+
+## Project memory
+
+`MEMORY.md` in the root holds what the owner decided about this project, and why. No tool loads it for you.
+
+- **Read it** before you change design, gameplay, wording, tools or release steps, and before you ask the owner something it may answer. The owner's newest message wins over a line there. A `said` line wins over your own preference, and an `inferred` line is only a hint.
+- **Write to it** when the owner picks, rejects or corrects something, or says "always" or "never" about this project. Add one line in the same PR as the work: `- **Decision.** Why. (said YYYY-MM-DD, source)`. Use `inferred` when you concluded it yourself.
+- **Keep it small.** When a decision changes, edit its line. Delete what is no longer true. Over 40 lines, merge or drop before you add.
+- **Leave out** what the code, Git or Linear already shows, task status, secrets, and anything about people's private lives. This repository is public, so write only what fits a public page. Preferences that are not about this project do not belong here.
