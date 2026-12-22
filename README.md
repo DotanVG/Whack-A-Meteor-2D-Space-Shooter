@@ -1,3 +1,9 @@
+<!-- deployment-links:begin -->
+[![Open Production](https://img.shields.io/badge/Production-111827?style=for-the-badge&logo=itchdotio)](https://dotanv.itch.io/whack-a-meteor) [![Open Unity Staging](https://img.shields.io/badge/Unity_Staging-2563eb?style=for-the-badge&logo=vercel)](https://whack-a-meteor-dev.vercel.app/)
+
+These links are for the original Unity version. The [new Godot version](https://whack-a-meteor-godot.vercel.app/) has no dedicated staging URL listed here.
+<!-- deployment-links:end -->
+
 <div align="center">
     <img src="https://i.ibb.co/hcb3K5L/Splash-Screen-PNG.png" alt="Game Logo" width="600"/>
     <h1>Whack-A-Meteor-2D-Space-Shooter 🚀🎮</h1>
